@@ -1,0 +1,51 @@
+header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+}
+
+header li {
+  display: inline-block;
+  margin: 20px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Courier New;
+}
+
+h1 {
+  font-family: Courier New;
+  color: #a06b6b;
+  font-weight: 30;
+  text-align: center;
+  font-size: 60px;
+  background-color: #f7f3f3
+
+}
+  
+header a {
+  text-decoration: none;
+  color: #a06b6b;
+}
+
+h3 {
+  color: #a06b6b
+}
+
+h3 {
+  font-family: Courier New;
+} 
+
+
+body {
+  background-color: #e8d5d5;
+}
+
+h2 {
+    color: #a06b6b;
+}
+
+h2 {
+    font-family: Courier New;
+}

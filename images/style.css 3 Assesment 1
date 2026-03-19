@@ -1,0 +1,29 @@
+h1 {
+   color: #a06b6b;
+}
+
+h1 {
+  font-family: Courier New;
+  font-weight: 30;
+  text-align: center;
+  font-size: 75px;
+  background-color: #f7f3f3;
+  
+}
+
+h3 {
+  color: #a06b6b
+}
+
+h3 {
+  font-family: Courier New;
+} 
+
+
+body {
+  background-color: #e8d5d5;
+}
+
+nav {
+  font-family: Courier New;
+}

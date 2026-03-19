@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>All About Tanvi</title>
+<link href='style.css' rel='stylesheet'>
+</head>
+
+<h1>All About Tanvi!</h1>
+
+<h3>Hi I'm Tanvi! This is a website that is all about me. I'm going to share my culture, my family & my interests!</h3>
+  
+  <nav>
+    <ul>
+        <li><a href="/My Culture">My Culture</a></li>
+        <li><a href="/My Family">My Family</a></li>
+        <li><a href="/My Interests">My Interests</a></li>
+    </ul>
+</nav>
